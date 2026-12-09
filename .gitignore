@@ -1,0 +1,19 @@
+# srodowisko i cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# dataset (za duzy dla GitHuba - trzymany osobno, np. Google Drive)
+*.npz
+
+# duze/lokalne kopie
+sample_images_full/
+outputs_bundle/
+outputs_bundle.zip
+notebook*.ipynb
+
+# materialy z zajec
+Zajecia*.pdf
+Wymagania.pdf

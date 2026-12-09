@@ -1,0 +1,1 @@
+{"mean": [0.7960672922669754, 0.6596430483601213, 0.6963897506456445], "std": [0.22645903743805954, 0.2597714561936196, 0.09621844828894886], "classes": ["basophil", "eosinophil", "erythroblast", "immature granulocyte", "lymphocyte", "monocyte", "neutrophil", "platelet"], "model": "resnet18"}

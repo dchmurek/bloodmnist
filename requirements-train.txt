@@ -1,0 +1,6 @@
+# Dodatkowe zaleznosci do trenowania, EDA, ewaluacji i XAI (src/train.py, eda.py, evaluate.py, xai.py, export_onnx.py)
+-r requirements.txt
+scikit-learn
+matplotlib
+captum
+onnx

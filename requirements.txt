@@ -1,0 +1,10 @@
+# Zaleznosci APLIKACJI (Python 3.10+). Do trenowania/EDA/XAI: requirements-train.txt
+# Dodatkowy indeks: na Windows/Linux pobiera lekkiego torcha CPU (~200 MB zamiast ~2.5 GB z CUDA); na macOS pip uzyje PyPI.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy>=1.26
+pandas>=2.2,<3
+streamlit>=1.68
+onnxruntime>=1.18
+Pillow>=10
+torch>=2.2
+torchvision>=0.17
