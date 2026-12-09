@@ -38,6 +38,7 @@ Options: `run.bat setup` / `bash run.sh setup` (install only), `... update` (rei
 - **Classification:** pick a folder of samples (`sample_images/`) or upload your own images. Interactive results table (click a row → preview, Grad-CAM, class probabilities), *OK / uncertain / ERROR* statuses, CSV export.
 - **Result analysis:** confusion matrix, per-class metrics and confidence calibration computed live with pandas.
 - **Model & training:** test metrics, learning curves, EDA and XAI plots.
+- **Language and theme:** switch English / Polski and dark / light at the top of the page (default: English, dark).
 
 The true label is read from the file or folder name (e.g. `monocyte_03.png`, `mix_0007__neutrophil.png`), which lets the app compute accuracy. Your own photos work too (without accuracy statistics).
 
